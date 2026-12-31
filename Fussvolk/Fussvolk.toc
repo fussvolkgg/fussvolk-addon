@@ -1,0 +1,35 @@
+## Interface: 16001, 16002
+## Title: |cffE8742AFussvolk|r Hardcore
+## Title-deDE: |cffE8742AFussvolk|r Hardcore
+## Notes: Begleit-Addon für das Fussvolk-Hardcore-Event in WoW: Forever. Todesmeldungen, Regelsperren, Gildenkarte, Sprachchat nach Entfernung.
+## Notes-deDE: Begleit-Addon für das Fussvolk-Hardcore-Event in WoW: Forever. Todesmeldungen, Regelsperren, Gildenkarte, Sprachchat nach Entfernung.
+## Author: Fussvolk Projektleitung
+## Version: 0.5.3
+## IconTexture: Interface\AddOns\Fussvolk\Media\siegel64
+## SavedVariables: FussvolkDB
+## SavedVariablesPerCharacter: FussvolkCharDB
+## X-Website: https://fussvolk.gg
+
+# Schreibt der Launcher. Fehlt die Datei, läuft das Addon trotzdem.
+Launcher.lua
+Core.lua
+Zustand.lua
+Style.lua
+Rules.lua
+Deaths.lua
+Glut.lua
+Social.lua
+Position.lua
+Companions.lua
+Karte.lua
+Gruppen.lua
+Stimme.lua
+UI.lua
+Addons.lua
+Basar.lua
+Testlabor.lua
+Blick.lua
+Tafel.lua
+Hauptfenster.lua
+Willkommen.lua
+Selbsttest.lua
